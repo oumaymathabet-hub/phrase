@@ -1,0 +1,27 @@
+ALGORITHM AnalysePhrase 
+VAR
+    c : CHAR
+
+    length, words, vowels : INTEGER
+BEGIN
+    length :=0;
+    words :=1 
+    CHAR :=0
+read(c)
+while c # '.'
+    length := length + 1
+if c := ' ' then
+words := words + 1
+EndIf
+
+If c := 'a' or c := 'e' or c:= 'i' or c:= 'o' or c:= 'u' or c:= 'y' or c:= 'A' or 
+c:='E' or c:='I' or c:='O' or c:='U' or c:='Y' then
+vowels := vowels + 1
+EndIf
+read (c)
+EndWhile
+length := length + 1
+write ("length = " )
+write("Number of Words = ")
+write("Number of vowels = ")
+END
